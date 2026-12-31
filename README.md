@@ -4,6 +4,18 @@
 
 > 玩法：桌面上有 4 个数字，用 ＋ − × ÷ 把它们算成 **24**。
 
+## 界面预览
+
+| 首页 | 关卡选择 |
+| --- | --- |
+| ![首页](docs/screenshots/home.png) | ![关卡选择](docs/screenshots/levels.png) |
+
+| 答题（加减关） | 答对庆祝 | 提示气泡 |
+| --- | --- | --- |
+| ![答题](docs/screenshots/game.png) | ![答对庆祝](docs/screenshots/win.png) | ![提示](docs/screenshots/hint.png) |
+
+截图来自 iPhone 17 Pro 模拟器（402×874pt @3x），由 `integration_test/screenshot_test.dart` 生成。
+
 ## 功能
 
 - **12 个关卡，从易到难**
